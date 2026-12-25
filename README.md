@@ -103,48 +103,17 @@ Only uncertain extractions reach a vision model, and that is where the saving co
   <img alt="How the Document Intelligence Refinery works: a complex PDF goes through fast extraction, then a confidence check. High confidence goes straight to the result. Low confidence goes to a vision model first. Every result is a fact linked to its place on the page." src="./assets/refinery-light.svg" width="100%">
 </picture>
 
-## Research and education
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔬 Research at BETiN
-- Trained and evaluated deep neural networks that classify **plant disease** from raw images
-- Prepared balanced crop image datasets covering **30+ disease categories**
-- Built Python pipelines for **biological sequence** alignment, data cleaning and baseline benchmarks
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 Education
-- **MSc in Information Systems**<br>Addis Ababa University, 2019–2022
-- **BSc in Information Technology**<br>Hawassa University, 2010–2014
-- **AI, ML and Data Engineering training**<br>10 Academy, 2024
-
-</td>
-</tr>
-</table>
-
-## Experience
-
-| When | Role |
-|:--|:--|
-| **2026&nbsp;–&nbsp;now** | AI Engineer / Data Scientist, Relevance Lab (client: EthSwitch) |
-| **2025** | AI Engineer, DeepLearningIntelligence |
-| **2022&nbsp;–&nbsp;2026** | AI Researcher, BETiN |
-| **2017&nbsp;–&nbsp;2019** | Junior AI Researcher, BETiN |
-| **2015&nbsp;–&nbsp;2017** | Software Engineer, MiNT |
-
 ## Toolkit
 
-| Area | Tools |
+| What I do | Tools I use |
 |:--|:--|
-| **Agents and LLMs** | LangGraph, LangChain, RAG, tool calling, prompt engineering |
-| **Machine learning** | PyTorch, TensorFlow, Keras, scikit-learn, LightGBM, ONNX, OpenCV |
-| **Data and retrieval** | PostgreSQL, MySQL, Pinecone, FAISS, ChromaDB |
-| **Cloud and automation** | Docker, AWS, GCP, Airflow, n8n, Git |
-| **Languages** | Python, SQL, Java, C++, C#, R |
+| 🤖 **Build AI agents**<br>Assistants that call tools within strict limits and return validated answers | LangGraph, LangChain, Pydantic |
+| 🔎 **Ground answers**<br>RAG search over documents, contracts and API specifications | Pinecone, ChromaDB, FAISS |
+| 🧠 **Train and test models**<br>Image classification, prediction and fraud scoring | PyTorch, TensorFlow, Keras, scikit-learn, LightGBM, ONNX, OpenCV |
+| ⚙️ **Automate workflows**<br>Scheduled jobs, data pipelines and browser automation | n8n, Airflow, Playwright, REST APIs |
+| ☁️ **Deploy and store**<br>Containerized services, cloud hosting and databases | Docker, AWS, GCP, PostgreSQL, MySQL |
+
+**Main languages:** Python and SQL. **Also:** Java, C++, C# and R.
 
 ---
 
