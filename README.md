@@ -16,6 +16,10 @@ At BETiN I trained and evaluated deep learning models that classify plant diseas
 
 ## Selected work
 
+### [Heritage Short, an AI film pipeline](https://github.com/GetachewAbebe/AI_Content_Generation)
+Turns a storyboard into a narrated Amharic short film, using AI-generated images, speech and music. It regenerates only what changed, recovers from crashes, and logs the cost of every model call.<br>
+<sub>Python · Gemini TTS · FLUX.2 · ACE-Step · FFmpeg</sub>
+
 ### Agentic platform assistant
 A conversational assistant for billing and lending platforms. It combines hybrid RAG over documentation and API specifications with deterministic, read-only tools for transaction status, biller lookups and dispute tracking.<br>
 <sub>LangGraph · Hybrid RAG · Tool calling · Python</sub>
